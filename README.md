@@ -7,3 +7,5 @@ jasmine's coursework for BIOL4110
 [Link to worksheet A02](https://github.com/jasminebeyer/beyer_jasmine/blob/main/worksheet_a02.ipynb)
 
 [Link to worksheet A03](https://github.com/jasminebeyer/beyer_jasmine/blob/main/worksheet_a03.ipynb)
+
+[Link to worksheet A04](https://github.com/jasminebeyer/beyer_jasmine/blob/main/worksheet_a04.ipynb)
