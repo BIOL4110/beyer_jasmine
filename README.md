@@ -12,4 +12,4 @@ jasmine's coursework for BIOL4110
 
 [Link to worksheet A05](https://github.com/jasminebeyer/beyer_jasmine/blob/main/worksheet_a05.ipynb)
 
-[Link to Reflection](BIOL 4110 Reflection.md)
+[Link to Reflection](https://github.com/BIOL4110/beyer_jasmine/blob/main/BIOL%204110%20Reflection.md)
